@@ -159,6 +159,7 @@ A collection of awesome things regarding the React ecosystem.
 - [tagify](https://github.com/yairEO/tagify) - Lightweight, efficient Tags input component
 - [puck](https://github.com/puckeditor/puck) - The visual editor for React
 - [json-edit-react](https://github.com/CarlosNZ/json-edit-react) - Highly configurable JSON/Object tree editor/viewer
+- [whatsapp-chat-widget-react](https://github.com/mcdavidobioha/whatsapp-chat-widget-react-typescript) - Floating contact form that opens a WhatsApp message draft without a backend
 
 #### React Components Sandboxes
 
