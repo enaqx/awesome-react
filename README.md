@@ -107,6 +107,7 @@ A collection of awesome things regarding the React ecosystem.
 - [lucide-react](https://github.com/lucide-icons/lucide) - Beautiful & consistent icon toolkit
 - [heroicons](https://github.com/tailwindlabs/heroicons) - Beautiful hand-crafted SVG icons by the makers of Tailwind CSS
 - [thesvg](https://github.com/GLINCKER/thesvg) - A collection of free SVG icons for popular brands and technologies
+- [fmicon-react](https://github.com/Kakahaja07/fmicon) - 1,021 free icons in 9 styles with payment logos, tree-shakeable components and an MCP server for coding agents
 
 #### React Routing
 
