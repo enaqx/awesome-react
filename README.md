@@ -179,6 +179,7 @@ A collection of awesome things regarding the React ecosystem.
 - [react-grid-layout](https://github.com/react-grid-layout/react-grid-layout) - A draggable and resizable grid layout with responsive breakpoints
 - [tanstack-table](https://github.com/TanStack/table) - Headless UI for building powerful tables & datagrids
 - [react-data-grid](https://github.com/Comcast/react-data-grid) - Feature-rich and customizable data grid React component
+- [react-datagrid](https://github.com/revolist/react-datagrid) - MIT-licensed React data grid with spreadsheet-style editing, row and column virtualization, and custom cell renderers.
 
 #### React Maps
 
