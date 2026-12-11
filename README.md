@@ -122,6 +122,7 @@ A collection of awesome things regarding the React ecosystem.
 - [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) - React specific linting rules for ESLint
 - [react-scan](https://github.com/aidenybai/react-scan) - Scan for React performance issues and eliminate slow renders in your app
 - [why-did-you-render](https://github.com/welldone-software/why-did-you-render) - Monkey patches React to notify you about avoidable re-renders
+- [react-memory-leak-detector](https://github.com/mvladm14/react-memory-leak-detector) - Detects memory leaks in React components and hooks, in development and production, and emits leak events you can subscribe to
 
 #### React Libraries
 
