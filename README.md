@@ -78,6 +78,7 @@ A collection of awesome things regarding the React ecosystem.
 - [headlessui](https://github.com/tailwindlabs/headlessui) - Completely unstyled, accessible UI components for React
 - [ruixen-ui](https://github.com/ruixenui/ruixen.com) - Modern, lightweight React component library with elegant design
 - [billingsdk](https://github.com/dodopayments/billingsdk) - Type-safe billing and subscription components built with TypeScript, Tailwind CSS and shadcn/ui
+- [detent-ui](https://github.com/ds-spec/detent-ui) - Components for AI products built on shadcn/ui: prompt box, model picker, tool calls and agent status, installed as source with the shadcn CLI
 
 #### React State Management and Data Fetching
 
