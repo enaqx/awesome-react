@@ -209,6 +209,7 @@ A collection of awesome things regarding the React ecosystem.
 - [formatjs](https://github.com/formatjs/formatjs) - Internationalize your web apps
 - [react-i18next](https://github.com/i18next/react-i18next) - Internationalization for React done right
 - [react-intlayer](https://github.com/aymericzip/intlayer) - Internationalization focused on maintainability for React
+- [whisper-i18n](https://github.com/Shilo/whisper-i18n) - Tiny i18n with lazy-loaded locales, plurals and Intl formatting, through a single React hook
 
 #### React Graphics and Animations
 
