@@ -100,6 +100,7 @@ A collection of awesome things regarding the React ecosystem.
 - [styled-components](https://github.com/styled-components/styled-components) - Visual primitives for the component age
 - [emotion](https://github.com/emotion-js/emotion) - CSS-in-JS library designed for high performance style composition
 - [vanilla-extract](https://github.com/vanilla-extract-css/vanilla-extract) - Zero-runtime Stylesheets-in-TypeScript
+- [everyone-s-design](https://github.com/flffkaos-pixel/everyone-s-design) - Free, MIT licensed design tokens for 76 brand design systems - CSS custom properties, DTCG JSON, a Tailwind preset and a typed React theme file (https://everyonesdesign.pages.dev/)
 
 #### React Icon Libraries
 
