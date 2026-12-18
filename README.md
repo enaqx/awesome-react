@@ -79,6 +79,8 @@ A collection of awesome things regarding the React ecosystem.
 - [ruixen-ui](https://github.com/ruixenui/ruixen.com) - Modern, lightweight React component library with elegant design
 - [billingsdk](https://github.com/dodopayments/billingsdk) - Type-safe billing and subscription components built with TypeScript, Tailwind CSS and shadcn/ui
 
+- [revido-kit](https://github.com/Revido-LLC/revido-kit) - Accessible React Aria and Tailwind CSS v4 component library with design tokens and theme builder.
+
 #### React State Management and Data Fetching
 
 - [redux](https://github.com/reduxjs/redux) - Predictable State Container for JavaScript Apps
