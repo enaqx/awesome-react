@@ -193,6 +193,7 @@ A collection of awesome things regarding the React ecosystem.
 - [react-vis](https://github.com/uber/react-vis) - Data Visualization Components
 - [nivo](https://github.com/plouc/nivo) - Provides a rich set of data visualization components built on top of the D3 and React libraries
 - [xyflow](https://github.com/xyflow/xyflow) - A customizable React component for building node-based editors and interactive diagrams
+- [bklit-ui](https://github.com/bklit/bklit-ui) - Animated chart components for React, built with D3 and Motion
 
 #### React Renderers
 
