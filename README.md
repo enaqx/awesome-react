@@ -159,6 +159,7 @@ A collection of awesome things regarding the React ecosystem.
 - [tagify](https://github.com/yairEO/tagify) - Lightweight, efficient Tags input component
 - [puck](https://github.com/puckeditor/puck) - The visual editor for React
 - [json-edit-react](https://github.com/CarlosNZ/json-edit-react) - Highly configurable JSON/Object tree editor/viewer
+- [winkfold](https://github.com/AdityaKodez/winkfold) - Animated, interactive, deterministic SVG avatars for React and RSC (zero dependencies, 163 characters)
 
 #### React Components Sandboxes
 
