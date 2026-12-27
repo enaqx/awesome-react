@@ -193,6 +193,7 @@ A collection of awesome things regarding the React ecosystem.
 - [react-vis](https://github.com/uber/react-vis) - Data Visualization Components
 - [nivo](https://github.com/plouc/nivo) - Provides a rich set of data visualization components built on top of the D3 and React libraries
 - [xyflow](https://github.com/xyflow/xyflow) - A customizable React component for building node-based editors and interactive diagrams
+- [chartpatch](https://github.com/ChristenJacquottet/chartpatch) - Copy-and-own React chart blocks on shadcn/ui and Recharts with typed data contracts, semantic chart validation, and zero-row AI chat and MCP adapters
 
 #### React Renderers
 
