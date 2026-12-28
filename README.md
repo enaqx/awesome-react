@@ -173,6 +173,7 @@ A collection of awesome things regarding the React ecosystem.
 - [formily](https://github.com/alibaba/formily) - Alibaba Group Unified Form Solution
 - [tanstack-form](https://github.com/TanStack/form) - Headless, performant, and type-safe form state management
 - [formisch](https://github.com/open-circle/formisch) - The schema-based, headless form library for React
+- [ohqs-react](https://github.com/instabids/ohqs-react) - Zero-dependency headless React 18/19 hooks and components for 47 bilingual Open Home Quote Standard (OHQS v1) scope forms and 36 pure-math residential sizing calculators
 
 #### React Tables and Grids
 
