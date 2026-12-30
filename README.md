@@ -173,6 +173,7 @@ A collection of awesome things regarding the React ecosystem.
 - [formily](https://github.com/alibaba/formily) - Alibaba Group Unified Form Solution
 - [tanstack-form](https://github.com/TanStack/form) - Headless, performant, and type-safe form state management
 - [formisch](https://github.com/open-circle/formisch) - The schema-based, headless form library for React
+- [form-saver-react](https://github.com/utilmind/form-saver/tree/master/react) - React hooks to save and restore controlled and uncontrolled forms using localStorage, sessionStorage or the URL hash
 
 #### React Tables and Grids
 
