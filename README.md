@@ -236,6 +236,7 @@ A collection of awesome things regarding the React ecosystem.
 - [bookcars](https://github.com/aelassas/bookcars) - Car rental platform
 - [notifuse](https://github.com/Notifuse/notifuse) - Modern self-hosted emailing platform to send newsletters & transactional emails
 - [cate](https://github.com/0-AI-UG/cate) - An open source IDE on an infinite zoomable canvas, with editor, terminal, and browser panels
+- [mocard](https://github.com/2455418937wang-coder/mocard) - Client-side React 19 + TypeScript studio for Markdown carousels, screenshot mockups, ATS resumes, and invoices
 
 ### React Native
 
