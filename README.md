@@ -42,6 +42,7 @@ A collection of awesome things regarding the React ecosystem.
 - [React Community](https://react.dev/community)
 - [React Conferences](https://react.dev/community/conferences)
 - [React CodeSandbox Playground](https://codesandbox.io/s/new)
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension to inspect live web pages and extract Tailwind v4 tokens, DESIGN.md specs, typography, and color palettes.
 
 #### React Tutorials
 
