@@ -159,6 +159,7 @@ A collection of awesome things regarding the React ecosystem.
 - [tagify](https://github.com/yairEO/tagify) - Lightweight, efficient Tags input component
 - [puck](https://github.com/puckeditor/puck) - The visual editor for React
 - [json-edit-react](https://github.com/CarlosNZ/json-edit-react) - Highly configurable JSON/Object tree editor/viewer
+- [oxpage](https://github.com/oxpage/oxpage) - Zero-backend, zero-AGPL WebAssembly Office viewer (`oxpage/react`) for DOCX, PPTX, XLSX, CSV & WPS with SVG, PNG, and vector PDF 1.7 export
 
 #### React Components Sandboxes
 
